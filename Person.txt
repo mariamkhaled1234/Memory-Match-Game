@@ -1,0 +1,61 @@
+1. AI Algorithm
+Implementation
+The chosen AI algorithm (BFS, DFS,
+UCS, A*, Minimax, KB, etc.) is
+implemented accurately from
+scratch/logic. The agent solves the
+problem optimally or competes
+intelligently without logical flaws
+    
+	الحالة                           	
+Implemented from scratch	                  متحقق	ComputerAgent 
+Competes intelligently                	متحقق	بيفتكر كروتي وكروته، ولو عارف زوج بيختاره
+Without logical flaws	          متحقق بيختار من الكروت المقفولة بس، ومش بيختار نفس الكارت مرتين
+Solves optimally	                مش متحقق بالكامل	ذاكرته ناقصة عن قصد (55% و88%)
+
+لو 1        ->"recall": 1.00
+------------------------------------------------------------------
+2. Environment & Input
+Validation
+Well-designed, clear interactive
+environment (Human vs. AI or AI
+Solver). Comprehensive input
+validation handles all invalid or
+edge-case user inputs gracefully
+without crashing.  
+
+try and except
+To handle invalid or corrupted images without crashing the program during image validation
+الضغط على كارت مفتوح أو متطابق، أو على كارت تالت، بيتجاهل.
+الضغط أثناء دور الكمبيوتر بيتجاهل.
+Restart وسط الأنيميشن مش بيعمل مشاكل بسبب self.session
+---------------------------------------------------------------------
+3. Code Quality &
+Modularity
+Clean, modular, and readable code
+structured into well-defined classes
+and functions with zero redundancy
+
+الكود مقسم لدوال واضحة
+classes
+
+----------------------------------------------------------------------
+4. Project Presentation Clear, engaging, and well-structured
+presentation within the time limit.
+Thoroughly explains the project
+idea, problem formulation, and AI
+algorithm mechanics.
+
+
+presentation
+
+----------------------------------------------------------------------
+5. Individual Discussion:
+Code & Curriculum
+----------------------------------
+6. Optional Bonus Tasks Successfully implements both a welldesigned Python GUI and a
+meaningful
+comparison/combination of multiple
+AI algorithms (e.g., selectable
+difficulty levels).
+
